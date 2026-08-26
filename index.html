@@ -1,0 +1,14 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>my AI</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<aside><div class="brand">my <b>AI</b></div>
+<nav><button class="active" data-mode="text">✦ Chat</button><button data-mode="image">▧ Image</button><button data-mode="video">▶ Video</button><button data-mode="code">{ } Code</button><button data-mode="dialogue">◉ Dialogue</button></nav>
+<div class="side-title">History</div><div id="history"></div></aside>
+<main><header><span id="modeTitle">Chat</span><span class="status">● API connected</span></header>
+<section id="welcome"><div class="orb">✦</div><h1>What can I create for you?</h1><p>Text, images, video, code, or a real two-model dialogue.</p></section>
+<section id="result"></section>
+<form id="composer"><div class="attachments"><label>＋<input id="file" type="file" hidden></label><span id="fileName"></span></div>
+<textarea id="prompt" placeholder="Ask my AI anything..." rows="3"></textarea>
+<div class="bottom"><span id="hint">Powered by real AI APIs</span><button id="send">Send ↑</button></div></form>
+</main><script src="/app.js"></script></body></html>
